@@ -1,0 +1,56 @@
+# ===== Android / Gradle =====
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+output.json
+freeline.py
+freeline/
+freeline_project_description.json
+
+# ===== NDK / CMake =====
+.cxx/
+obj/
+libs/
+*.o
+*.so
+*.a
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+build.ninja
+.ninja_deps
+.ninja_log
+compile_commands.json
+
+# ===== Зависимости проекта =====
+# SDL2 и OpenAL Soft, скачиваемые fetchDeps
+/app/.deps/
+
+# ===== AndroidIDE =====
+.acside/
+.acside
+*.acside
+
+# ===== Логи и временные файлы =====
+*.log
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# ===== Прочее =====
+/keystore.properties
+*.jks
+*.keystore

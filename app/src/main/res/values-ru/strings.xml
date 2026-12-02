@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">ZDoom</string>
+    <string name="hint">Папка с файлами игры:\n%1$s</string>
+    <string name="empty">Игра не найдена. Нажмите «Добавить WAD» и выберите doom.wad, doom2.wad, freedoom… (IWAD).</string>
+    <string name="iwad">Игра (IWAD)</string>
+    <string name="mods">Моды · нажмите, чтобы включить, удерживайте для удаления</string>
+    <string name="args">Доп. параметры, например +skill 3 -warp 1 5</string>
+    <string name="add">Добавить WAD</string>
+    <string name="play">Играть</string>
+    <string name="no_iwad">Сначала добавьте IWAD (doom2.wad, freedoom2.wad…)</string>
+    <string name="copied">Скопировано файлов: %1$d</string>
+    <string name="delete_q">Удалить %1$s?</string>
+    <string name="demo_storage_title">Папка с демо</string>
+    <string name="demo_storage_msg">Записанные демо сохраняются в /sdcard/ZDEMO, чтобы их можно было открыть любым файловым менеджером. Для этого нужен «Доступ ко всем файлам». Без него демо попадут в папку приложения.</string>
+    <string name="allow">Разрешить</string>
+    <string name="skip">Пропустить</string>
+    <string name="customize_controls">Настроить управление</string>
+    <string name="ed_hint">Перетаскивайте · нажмите, чтобы выбрать · инвентарь и полёт: только Heretic и Hexen · Прыжок и Приседание: включите «Доп. кнопки» (прыжок в Hexen всегда включён)</string>
+    <string name="ed_pick">Выберите кнопку</string>
+    <string name="ed_hide">Скрыть</string>
+    <string name="ed_show">Показать</string>
+    <string name="ed_required">Обязательная</string>
+    <string name="ed_reset">Сброс</string>
+    <string name="ed_done">Готово</string>
+    <string name="ed_reset_done">Раскладка по умолчанию</string>
+    <string-array name="ed_names">
+        <item>Огонь</item>
+        <item>Действие</item>
+        <item>Пред. оружие</item>
+        <item>След. оружие</item>
+        <item>Меню</item>
+        <item>Карта</item>
+        <item>Консоль</item>
+        <item>Инвентарь ←</item>
+        <item>Инвентарь →</item>
+        <item>Предмет</item>
+        <item>Лететь вверх</item>
+        <item>Лететь вниз</item>
+        <item>Прыжок</item>
+        <item>Приседание</item>
+        <item>Стик</item>
+    </string-array>
+    <string name="mp_title">Сетевая игра</string>
+    <string name="mp_join">Остальные подключаются так:</string>
+    <string name="ed_extra_off">Доп. кнопки: ВЫКЛ</string>
+    <string name="ed_extra_on">Доп. кнопки: ВКЛ</string>
+</resources>

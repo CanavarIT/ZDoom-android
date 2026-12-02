@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">ZDoom</string>
+    <string name="hint">Game files folder:\n%1$s</string>
+    <string name="empty">No game found. Tap “Add WAD” and pick doom.wad, doom2.wad, freedoom… (an IWAD).</string>
+    <string name="iwad">Game (IWAD)</string>
+    <string name="mods">Mods · tap to enable, long-press to delete</string>
+    <string name="args">Extra options, e.g. +skill 3 -warp 1 5</string>
+    <string name="add">Add WAD</string>
+    <string name="play">Play</string>
+    <string name="no_iwad">Add an IWAD first (doom2.wad, freedoom2.wad…)</string>
+    <string name="copied">Copied files: %1$d</string>
+    <string name="delete_q">Delete %1$s?</string>
+    <string name="demo_storage_title">Demos folder</string>
+    <string name="demo_storage_msg">Recorded demos are saved to /sdcard/ZDEMO so you can reach them from any file manager. This needs “All files access”. Without it they go to the app’s own folder.</string>
+    <string name="allow">Allow</string>
+    <string name="skip">Skip</string>
+    <string name="customize_controls">Customize controls</string>
+    <string name="ed_hint">Drag to move · tap to select · inventory and flight: Heretic and Hexen only · Jump and Crouch: turn on “Extra buttons” (Jump is always on in Hexen)</string>
+    <string name="ed_pick">Pick a button</string>
+    <string name="ed_hide">Hide</string>
+    <string name="ed_show">Show</string>
+    <string name="ed_required">Required</string>
+    <string name="ed_reset">Reset</string>
+    <string name="ed_done">Done</string>
+    <string name="ed_reset_done">Default layout restored</string>
+    <string-array name="ed_names">
+        <item>Fire</item>
+        <item>Use</item>
+        <item>Prev. weapon</item>
+        <item>Next weapon</item>
+        <item>Menu</item>
+        <item>Map</item>
+        <item>Console</item>
+        <item>Inv. left</item>
+        <item>Inv. right</item>
+        <item>Use item</item>
+        <item>Fly up</item>
+        <item>Fly down</item>
+        <item>Jump</item>
+        <item>Crouch</item>
+        <item>Move stick</item>
+    </string-array>
+    <string name="mp_title">Multiplayer</string>
+    <string name="mp_join">Others join with:</string>
+    <string name="ed_extra_off">Extra buttons: OFF</string>
+    <string name="ed_extra_on">Extra buttons: ON</string>
+</resources>

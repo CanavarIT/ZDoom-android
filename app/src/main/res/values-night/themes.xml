@@ -1,0 +1,26 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+  <!-- Minimal light Material 3 look: white surfaces, one deep-red accent taken from the logo. -->
+  <style name="Base.AppTheme" parent="Theme.Material3.Light.NoActionBar">
+    <item name="colorPrimary">@color/zd_red</item>
+    <item name="colorOnPrimary">#FFFFFF</item>
+    <item name="colorPrimaryContainer">@color/zd_red_tint</item>
+    <item name="colorOnPrimaryContainer">#3B0A0A</item>
+    <item name="colorSecondaryContainer">@color/zd_card</item>
+    <item name="colorOnSecondaryContainer">@color/zd_text</item>
+    <item name="colorSurface">#FFFFFF</item>
+    <item name="colorOnSurface">@color/zd_text</item>
+    <item name="colorOutline">@color/zd_stroke</item>
+    <item name="android:colorBackground">#FFFFFF</item>
+    <item name="android:textColorPrimary">@color/zd_text</item>
+    <item name="android:textColorSecondary">@color/zd_text_dim</item>
+  </style>
+
+  <style name="AppTheme" parent="Base.AppTheme" />
+
+  <style name="Label">
+    <item name="android:textSize">12sp</item>
+    <item name="android:textColor">@color/zd_text_dim</item>
+    <item name="android:letterSpacing">0.06</item>
+    <item name="android:textAllCaps">true</item>
+  </style>
+</resources>
